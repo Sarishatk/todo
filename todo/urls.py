@@ -18,6 +18,7 @@ from django.contrib import admin
 from django.urls import path
 from user_app.views import userRegistrationview,LoginView,logOut,BaseView
 from todo_list.views import Todolistview,TodoUpdateView,TodoDeleteView,CompleteView
+from api_test.views import *
 
 urlpatterns = [
     path('admin/', admin.site.urls),
@@ -29,4 +30,5 @@ urlpatterns = [
     path('update/<int:pk>/', TodoUpdateView.as_view(), name="update"),
     path('delete/<int:pk>/', TodoDeleteView.as_view(), name='delete'),
     path("complete/<int:pk>/", CompleteView.as_view(), name="complete"),
+      path('create-user/', CreateUserAPI.as_view(), name='create-user'),
 ]

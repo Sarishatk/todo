@@ -69,6 +69,7 @@ class TodoDeleteView(View):
 
         return redirect("home")
     
+    
 
 class CompleteView(View):
 

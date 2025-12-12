@@ -40,7 +40,7 @@ INSTALLED_APPS = [
     'user_app',
     'todo_list',
     'api_test',
-    'rest_framework'
+    'rest_framework',
 ]
 
 MIDDLEWARE = [
