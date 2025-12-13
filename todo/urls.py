@@ -31,5 +31,8 @@ urlpatterns = [
     path('delete/<int:pk>/', TodoDeleteView.as_view(), name='delete'),
     path("complete/<int:pk>/", CompleteView.as_view(), name="complete"),
     path('create-user/', CreateUserAPI.as_view(), name='create-user'),
-    path('retrieve/update/delete/<int:pk>',ReteievUpadateDeleteViwe.as_view(),name='retrieve_update_delete'),
-]
+    path(
+    'retrieve/update/delete/<int:pk>/',
+    ReteievUpadateDeleteViwe.as_view(),
+    name='retrieve_update_delete'
+    )]

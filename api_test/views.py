@@ -4,8 +4,7 @@ from rest_framework.views import APIView
 from rest_framework.response import Response
 from rest_framework import status
 from django.contrib.auth.models import User
-from django.shortcuts import get_list_or_404
-
+from django.shortcuts import get_object_or_404
 # Create your views here.
 
 
@@ -32,15 +31,11 @@ class CreateUserAPI(APIView):
         
         return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)
     
+    
 class ReteievUpadateDeleteViwe(APIView):
 
     def get(self, request, **kwargs):
-
         id = kwargs.get('pk')
-
-        user =  get_list_or_404(User, id = id)
-
+        user = get_object_or_404(User, id=id)
         serializer = UserSerializer(user)
-
         return Response(serializer.data)
-    
